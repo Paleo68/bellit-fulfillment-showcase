@@ -40,14 +40,3 @@ function handleAssemblyReaction(array $reaction, OrderStore $orders): bool
 ```
 
 The delivery job records the Telegram reaction status after the bot update succeeds. A later run can retry failed updates. For installment orders, the fulfillment flow can confirm handover with mono after Nova Poshta reports receipt.
-
-## Upwork portfolio copy
-
-**Title** · Bellit | Telegram & Nova Poshta Order Automation
-
-**Role** · Full-Stack E-commerce Developer
-
-**Description**  
-I connected OpenCart, Telegram, and Nova Poshta to streamline order fulfillment for Bellit. A manager can mark a paid order as assembled with a heart reaction in Telegram. A scheduled job checks waybill status, updates the order in OpenCart, and posts shipment or delivery reactions in the chat. The workflow also generates packing PDFs and retries failed Telegram updates.
-
-**Skills** · PHP · OpenCart · MySQL · API Integration · Process Automation
